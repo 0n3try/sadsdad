@@ -1,0 +1,70 @@
+html,
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+
+}
+
+header {
+  background-color: purple;
+  padding: 12px;
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  color: white;
+
+}
+
+button {
+  padding: 5px;
+  margin: 5px;
+  width: 100px;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+img {
+  width: 150px;
+  height: 150px;
+  border-radius: 10px;
+}
+
+.pelicula-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  margin: 10px 0;
+}
+
+.pelicula-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: purple;
+  border-radius: 10px;
+  color: white;
+}
+
+.voto {
+  display: flex;
+  justify-content: center;
+  align-items: start;
+}
+
+.voto>h2 {
+  font-size: 20px;
+}
+
+.pelicula-description {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}

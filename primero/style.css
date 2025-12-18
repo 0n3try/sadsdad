@@ -1,0 +1,65 @@
+html {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  background-color: black;
+  color: white;
+}
+
+h1 {
+  color: white;
+  text-align: center;
+}
+
+.containerSelect {
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+}
+
+label {
+  display: flex;
+  justify-content: center;
+}
+
+select {
+  display: flex;
+  justify-content: center;
+}
+
+button {
+  padding: 4px;
+}
+
+
+#personajes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.personajes {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 10px 0;
+}
+
+#favoritos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  align-items: center;
+  gap: 12px;
+
+}
+
+.favoritos {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 10px 0;
+}
